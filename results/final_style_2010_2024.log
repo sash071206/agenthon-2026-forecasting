@@ -1,0 +1,19 @@
+final-style: 780 pseudo-cards from 2010-06-01 to 2024-12-31
+cards=780  M0 mean=1.1083
+submitted  mean=1.0481  vs M0 -0.0603 (95% CI -0.0880 .. -0.0331)  beats M0 on 60% of cards
+v2         mean=1.0702  vs M0 -0.0381 (95% CI -0.0507 .. -0.0269)  beats M0 on 60% of cards
+                         M0  submitted     v2
+assets                                       
+BRL                   0.975      0.831  0.905
+EUR                   1.218      1.164  1.178
+EUR/JPY/CHF           0.975      0.908  0.956
+INR                   1.059      0.952  1.025
+KRW                   0.857      0.871  0.865
+KRW/INR/ZAR           1.082      1.016  1.058
+MXN                   1.013      0.909  0.973
+MXN/BRL/ZAR           1.023      1.005  1.011
+UST_1Y                1.249      1.136  1.201
+UST_3M                1.359      1.417  1.268
+UST_3M/UST_6M/UST_1Y  1.146      1.090  1.093
+UST_6M                1.475      1.406  1.434
+ZAR                   0.977      0.921  0.947

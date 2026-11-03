@@ -1,0 +1,18 @@
+classic: 1200 pseudo-cards from 2018-01-01 to 2024-12-31
+cards=1200  M0 mean=1.0711
+submitted  mean=1.0364  vs M0 -0.0348 (95% CI -0.0503 .. -0.0194)  beats M0 on 55% of cards
+v2         mean=1.0654  vs M0 -0.0058 (95% CI -0.0133 .. +0.0017)  beats M0 on 56% of cards
+                                  M0  submitted     v2
+assets                                                
+AUD                            0.942      0.930  0.942
+EUR                            1.017      0.980  0.998
+EUR/GBP/JPY                    1.196      1.184  1.196
+JPY                            1.098      1.038  1.073
+MKT                            1.126      1.065  1.127
+MKT/SMB/HML                    1.039      0.967  1.022
+MOM                            0.965      0.966  0.952
+NOK/SEK/CAD                    1.045      1.030  1.032
+UST_10Y                        1.194      1.162  1.200
+UST_2Y                         1.280      1.201  1.285
+UST_2Y/UST_5Y/UST_10Y/UST_30Y  0.901      0.887  0.904
+UST_30Y                        1.051      1.026  1.053

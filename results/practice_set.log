@@ -1,0 +1,24 @@
+t2-F1-curve-ust1y-001-ps1                      M0 2.086  submitted 3.260  v2 2.065
+t2-F1-curve-ust3m-002-ps1                      M0 2.067  submitted 2.150  v2 1.551
+t2-F1-fx-eur-020-ps1                           M0 0.616  submitted 0.698  v2 0.604
+t2-F1-fx-inr-010-ps1                           M0 0.863  submitted 1.006  v2 0.966
+t2-F1-fx-krw-011-ps1                           M0 0.687  submitted 0.588  v2 0.567
+t2-F1-fx-zar-009-ps1                           M0 1.327  submitted 1.196  v2 1.274
+t2-F2-curve-ust1y-003-ps1                      M0 0.391  submitted 0.440  v2 0.370
+t2-F2-curve-ust6m-004-ps1                      M0 1.842  submitted 1.135  v2 1.158
+t2-F2-fx-brl-012-ps1                           M0 0.971  submitted 0.944  v2 1.069
+t2-F2-fx-eur-021-ps1                           M0 3.115  submitted 3.756  v2 3.254
+t2-F2-fx-krw-015-ps1                           M0 0.763  submitted 0.747  v2 0.679
+t2-F2-fx-mxn-013-ps1                           M0 0.628  submitted 0.627  v2 0.587
+t2-F2-fx-zar-014-ps1                           M0 1.226  submitted 1.509  v2 1.297
+t2-F3-curve-ust3m-ust6m-ust1y-006-ps1          M0 0.986  submitted 1.052  v2 1.039
+t2-F3-curve-ust3m-ust6m-ust1y-ust2y-005-ps1    M0 0.992  submitted 1.074  v2 0.982
+t2-F3-fx-eur-jpy-chf-022-ps1                   M0 0.887  submitted 0.823  v2 0.826
+t2-F3-fx-krw-inr-zar-017-ps1                   M0 0.433  submitted 0.371  v2 0.419
+t2-F3-fx-mxn-brl-zar-016-ps1                   M0 0.513  submitted 0.441  v2 0.479
+t2-F4-curve-ust3m-008-ps1                      M0 0.761  submitted 0.793  v2 0.763
+t2-F4-curve-ust6m-007-ps1                      M0 0.570  submitted 0.714  v2 0.573
+t2-F4-fx-brl-019-ps1                           M0 2.833  submitted 4.214  v2 3.372
+t2-F4-fx-mxn-018-ps1                           M0 0.571  submitted 0.818  v2 0.670
+
+MEAN over 22 cards: M0 1.1422  submitted 1.2888 (beats M0 on 9/22)  v2 1.1165 (beats M0 on 13/22)

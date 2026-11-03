@@ -1,0 +1,14 @@
+t2-FZ-tbills         rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-emfx           rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-ecb            rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-lag            rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-short          rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-onerow         rc=0 admissible=True method=crude fallback
+t2-FZ-missing        rc=0 admissible=True method=crude fallback
+t2-FZ-const          rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-nans           rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-ret            rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-index          rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-notext         rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+t2-FZ-datetime       rc=0 admissible=True method=EWMA-vol multivariate-t joint path
+13/13 admissible
