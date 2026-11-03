@@ -30,7 +30,7 @@ did in a week after uploads had closed.
 6. [Version 2, and what it taught](#6-version-2-and-what-it-taught)
 7. [Repository layout](#7-repository-layout)
 8. [Running it](#8-running-it)
-9. [Reproducing the results](#reproducing-the-results)
+9. [Reproducing the results](#9-reproducing-the-results)
 10. [How the entry was submitted](#10-how-the-entry-was-submitted)
 11. [Licences and acknowledgements](#11-licences-and-acknowledgements)
 
@@ -248,7 +248,7 @@ docker run --rm --network=none \
 `--network=none` shows that nothing depends on the internet. Without a House model endpoint,
 the text layer says so in the rationale and leaves the width unchanged.
 
-## Reproducing the results
+## 9. Reproducing the results
 
 The organisers' data are not redistributed here (see [Licences](#11-licences-and-acknowledgements)).
 The scripts read them from your clone of the Track 2 kit:
